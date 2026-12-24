@@ -94,7 +94,7 @@ title: Acting
       <tr><td>B.A. Literature</td><td>Nazarbayev University</td></tr>
       <tr><td>M.A. Physics</td><td>Stony Brook University</td></tr>
       <tr><td>Ph.D. Physics</td><td>Stony Brook University</td></tr> -->
-      <tr><td>Voice</td><td>Allie Trimm, Ross Baum, Stephanie Sedlbauer</td></tr>
+      <tr><td>Voice</td><td>Stephanie Sedlbauer</td></tr>
       <tr><td>Acting</td><td>David Garelik, Chris Martin</td></tr>
     </table>
 
